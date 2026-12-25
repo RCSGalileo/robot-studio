@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="24" viewBox="0 0 286 24">
+<title>Desktop targets · Linux · Windows · macOS</title>
+<g fill="#34495e"><rect width="128" height="24" rx="5"/><rect x="133" width="84" height="24" rx="5"/><rect x="222" width="64" height="24" rx="5"/></g>
+<g font-family="DejaVu Sans,Arial,sans-serif" font-weight="bold" font-size="12" text-anchor="middle" fill="#fff">
+<text x="64" y="16">Targets · Linux</text><text x="175" y="16">Windows</text><text x="254" y="16">macOS</text>
+</g></svg>

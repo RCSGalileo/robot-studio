@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="306" height="24" viewBox="0 0 306 24">
+<title>Robot Studio M0.9 · MuJoCo 4.0.1 · C++17 · Qt 6</title>
+<rect width="57" height="24" rx="5" fill="#087b72"/><rect x="62" width="116" height="24" rx="5" fill="#173a53"/><rect x="183" width="67" height="24" rx="5" fill="#205584"/><rect x="255" width="51" height="24" rx="5" fill="#216832"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" font-weight="bold" font-size="12" text-anchor="middle" fill="#fff">
+<text x="28" y="16">M0.9</text><text x="120" y="16">MuJoCo 4.0.1</text><text x="216" y="16">C++17</text><text x="280" y="16">Qt 6</text>
+</g></svg>
