@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="534" viewBox="0 0 1120 534" role="img" aria-labelledby="title desc">
+  <title id="title">Robot Studio desktop architecture</title>
+  <desc id="desc">Three desktop targets share a Qt and C++ workbench. The task editor uses MuJoCo kinematics. A separate gripper experiment runs MuJoCo dynamics in a worker process.</desc>
+  <rect width="1120" height="534" rx="18" fill="#10283b"/>
+  <g font-family="DejaVu Sans,Arial,sans-serif">
+    <g fill="#9db8c9" font-size="15" letter-spacing="2" font-weight="bold">
+      <text x="40" y="42">ROBOT STUDIO  /  DESKTOP ARCHITECTURE</text>
+      <text x="1080" y="42" text-anchor="end" fill="#6de1cb">M0.9</text>
+    </g>
+    <g stroke="#466175" fill="#1a394e">
+      <rect x="40" y="66" width="332" height="62" rx="10"/>
+      <rect x="394" y="66" width="332" height="62" rx="10"/>
+      <rect x="748" y="66" width="332" height="62" rx="10"/>
+    </g>
+    <g text-anchor="middle" font-size="21" fill="#edf7fa">
+      <text x="206" y="104">Linux · x86-64</text>
+      <text x="560" y="104">Windows · x64</text>
+      <text x="914" y="104">macOS · Apple silicon</text>
+    </g>
+    <path d="M206 128v32M560 128v32M914 128v32M290 242v38M830 242v38" fill="none" stroke="#87a6b7" stroke-width="3"/>
+    <rect x="40" y="160" width="1040" height="82" rx="10" fill="#d6f6ed"/>
+    <g text-anchor="middle" fill="#064e4b">
+      <text x="560" y="195" font-size="25" font-weight="bold">Shared desktop workbench</text>
+      <text x="560" y="223" font-size="18">C++17   /   Qt 6   /   OpenGL   /   Local .rproj files</text>
+    </g>
+    <path d="M281 270l9 10 9-10M821 270l9 10 9-10" stroke="#87a6b7" stroke-width="3" fill="none"/>
+    <rect x="40" y="282" width="503" height="214" rx="12" fill="#17364b" stroke="#3c6279"/>
+    <rect x="577" y="282" width="503" height="214" rx="12" fill="#17364b" stroke="#3c6279"/>
+    <g font-size="15" font-weight="bold" letter-spacing="1.5">
+      <text x="66" y="318" fill="#6de1cb">WORKCELL  /  KINEMATICS</text>
+      <text x="603" y="318" fill="#ffd290">GRIP EXPERIMENT  /  DYNAMICS</text>
+    </g>
+    <g font-size="23" font-weight="bold" fill="white">
+      <text x="66" y="358">In the desktop process</text>
+      <text x="603" y="358">Separate simulation worker</text>
+    </g>
+    <g font-size="18" fill="#d5e6ee">
+      <text x="66" y="397">URDF + meshes → scene and timeline</text>
+      <text x="66" y="430">MuJoCo → poses, Jacobians, distances</text>
+      <text x="66" y="463">Output → reach, clearance, contact events</text>
+      <text x="603" y="397">Force command → gripper model</text>
+      <text x="603" y="430">MuJoCo → contact dynamics at 0.5 ms</text>
+      <text x="603" y="463">Output → lift, slip, support force</text>
+    </g>
+  </g>
+</svg>
